@@ -1,0 +1,163 @@
+/* ============================================
+   BMW Website Styles - Clean Modern Version
+   Designed for clarity, luxury, and readability
+   ============================================ */
+
+/* ====== Global Styles ====== */
+body {
+  margin: 0;
+  padding: 40px;
+  background-color: #0b0c10; /* Dark navy black */
+  color: #d6e0f0; /* Light blue-white text */
+ 
+  line-height: 1.8;
+  
+  font-family: "Lobster", sans-serif;
+      
+}
+
+/* ====== Typography ====== */
+h1 {
+  font-family: "Lobster", cursive;
+  font-size: 2.6em;
+  color: #007aff; /* BMW blue */
+  text-align: center;
+  margin-top: 60px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  text-shadow: 0 0 12px rgba(0, 122, 255, 0.4);
+}
+
+h2 {
+  font-family: "Lobster", cursive;
+  font-size: 2em;
+  color: #66a3ff;
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 10px;
+}
+
+p {
+  max-width: 900px;
+  margin: 0 auto 30px auto;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 20px 25px;
+  border-left: 5px solid #007aff;
+  border-radius: 12px;
+  font-size: 1.05em;
+  color: #e3e6eb;
+  text-align: justify;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.25s ease, background-color 0.3s ease;
+}
+
+/* ====== Hover Effects ====== */
+p:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  transform: scale(1.01);
+}
+
+/* ====== Header (optional if you add one later) ====== */
+header {
+  background-color: #000;
+  padding: 25px 15px;
+  text-align: center;
+  border-bottom: 3px solid #007aff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 3em;
+  color: #007aff;
+  text-shadow: 0 0 10px rgba(0, 122, 255, 0.5);
+}
+
+/* ====== Footer ====== */
+footer {
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+  background-color: #000;
+  border-top: 3px solid #007aff;
+  color: #b0b0b0;
+  font-size: 0.9em;
+}
+
+footer p {
+  background: none;
+  border: none;
+  box-shadow: none;
+  color: #b0b0b0;
+  padding: 0;
+  margin: 0;
+}
+
+/* ====== Images & Videos ====== */
+img, video {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 14px;
+  display: block;
+  margin: 30px auto;
+  box-shadow: 0 0 18px rgba(0, 122, 255, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+img:hover, video:hover {
+  transform: scale(1.03);
+  box-shadow: 0 0 25px rgba(0, 122, 255, 0.6);
+}
+
+/* ====== Navbar (optional) ====== */
+ul#navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0a0a0a;
+  border-bottom: 2px solid #007aff;
+}
+
+#navbar li {
+  float: left;
+}
+
+#navbar li a {
+  display: block;
+  color: #f0f0f0;
+  text-align: center;
+  padding: 14px 18px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+#navbar li a:hover {
+  background-color: #007aff;
+  color: white;
+  transition: 0.3s ease;
+}
+
+/* ====== Responsive Design ====== */
+@media (max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  p {
+    font-size: 1em;
+    padding: 15px 20px;
+  }
+
+  img, video {
+    max-width: 100%;
+  }
+
+  #navbar li {
+    float: none;
+    text-align: center;
+  }
+}
